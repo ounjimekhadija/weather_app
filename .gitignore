@@ -1,0 +1,28 @@
+# Dépendances (dossier très lourd, à ne jamais versionner)
+node_modules/
+dist/
+dist-ssr/
+
+# Fichiers de configuration locale (très important pour protéger tes clés API)
+.env
+.env.*
+!.env.example
+
+# Logs de debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Fichiers système et éditeurs
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# TypeScript (si tu en utilises plus tard)
+*.tsbuildinfo
